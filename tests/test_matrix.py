@@ -80,3 +80,32 @@ def test_spiral_round(matrix, expected):
 )
 def test_parse_matrix(text, expected):
     assert parse_matrix(text) == expected
+
+@pytest.mark.parametrize(
+        "text, expected",
+        [
+            ("""
+            +-----+-----+-----+-----+
+            |  10 |  20 |  30 |  40 |
+            +-----+-----+-----+-----+
+            |  50 |  60 |  70 |  80 |
+            +-----+-----+-----+-----+
+            |  90 | 100 | 110 | 120 |
+            +-----+-----+-----+-----+
+            | 130 | 140 | 150 | 160 |
+            +-----+-----+-----+-----+
+            """,
+           [10, 50, 90, 130,
+            140, 150, 160,
+            120, 80, 40,
+            30, 20,
+            60, 100,
+            110,
+            70])
+        ]
+)
+def test_parse_and_spiral(text, expected):
+    matrix = parse_matrix(text)
+    result = spiral_round(matrix)
+
+    assert result == expected
