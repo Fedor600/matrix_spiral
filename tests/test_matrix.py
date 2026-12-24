@@ -109,3 +109,6 @@ def test_parse_and_spiral(text, expected):
     result = spiral_round(matrix)
 
     assert result == expected
+
+def test_empty_matrix():
+    assert spiral_round([]) == []
