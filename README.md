@@ -35,9 +35,9 @@ matrix_spiral/
 
 Для запуска требуется Python и установленный pytest.
 
-Установка pytest:
+Установка зависимостей:
 
-    python3 -m pip install pytest
+    python3 -m pip install -r requirements.txt
 
 Запуск тестов из корневой директории проекта:
 
